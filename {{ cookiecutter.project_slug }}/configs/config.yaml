@@ -1,0 +1,4 @@
+defaults:
+  - dataset: dataset
+  - model: log_reg
+  - training: training

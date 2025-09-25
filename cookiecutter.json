@@ -1,0 +1,7 @@
+{
+  "project_name": "ML Experiment Tracking Project",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_') }}",
+  "description": "ML experiment tracking with MLflow + DVC",
+  "author_name": "Your Name",
+  "open_source_license": ["MIT", "Apache-2.0", "None"]
+}
